@@ -619,6 +619,20 @@
       border-top: 1px solid var(--border);
     }
 
+
+    .projects-panel {
+      margin-top: 28px;
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 16px;
+      padding: 32px 36px;
+    }
+    .projects-list { display: grid; grid-template-columns: 1fr 1fr; gap: 28px 52px; margin-top: 18px; }
+    .project-title { font-family: 'Space Grotesk', sans-serif; font-weight: 600; font-size: 1.05rem; color: var(--text); margin-bottom: 6px; }
+    .project-title a { color: var(--accent); }
+    .project-desc { font-size: 14px; color: var(--text2); line-height: 1.6; }
+    .project-status { font-family: 'JetBrains Mono', monospace; font-size: 10px; letter-spacing: 0.06em; color: var(--muted2); margin-left: 8px; text-transform: uppercase; }
+
     /* ── CERTS ── */
     .certs-panel {
       background: var(--surface);
@@ -782,6 +796,7 @@
     @media (max-width: 860px) {
       .work-grid { grid-template-columns: 1fr 1fr; }
       .skills-grid { grid-template-columns: 1fr; }
+      .projects-list { grid-template-columns: 1fr; }
       .contact-panel { flex-direction: column; align-items: flex-start; }
       .certs-grid { grid-template-columns: 1fr; }
       .cert-row:nth-last-child(-n+2) { border-bottom: 1px solid var(--border2); }
@@ -827,7 +842,7 @@
           <path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"/>
         </svg>
       </button>
-      <a href="mailto:afeezirekeola@gmail.com" class="nav-resume">Resume ↗</a>
+      <a href="mailto:adefeez@gmail.com" class="nav-resume">Resume ↗</a>
     </div>
   </nav>
 
@@ -848,7 +863,7 @@
 
       <div class="hero-body">
         <p class="hero-desc">
-          9+ years designing distributed services and enterprise platforms across airline, healthcare &amp; ecommerce.
+          9+ years designing distributed services and enterprise platforms across airline, healthcare, education &amp; ecommerce. C# and .NET from Core through .NET 10.
           <strong>I build backend systems that scale.</strong>
         </p>
         <div class="hero-ctas">
@@ -871,8 +886,8 @@
           <div class="label">Records migrated</div>
         </div>
         <div class="stat-item">
-          <div class="num">10+</div>
-          <div class="label">Migrations</div>
+          <div class="num">200k+</div>
+          <div class="label">Passengers served</div>
         </div>
       </div>
     </section>
@@ -883,7 +898,7 @@
       <h2>Story + stack</h2>
 
       <div class="about-quote fade-in">
-        <p>I modernize legacy systems, lead migrations, and build reliable, high-performance services that support business growth — with a track record of <em>improving engineering processes and mentoring teams</em> along the way.</p>
+        <p>I design scalable backend systems, event-driven microservices and enterprise platforms on <em>C# and .NET</em>, run on Azure and AWS, with React and TypeScript up front. I lead zero-downtime migrations, modernize legacy platforms and mentor engineers — and I build daily with <em>Claude Code</em>, owning the architecture and reviewing every line it generates.</p>
       </div>
 
       <div class="skills-panel fade-in">
@@ -893,20 +908,39 @@
             <div class="skill-cat-label">Languages &amp; Frameworks</div>
             <div class="tags">
               <span class="tag">C#</span>
-              <span class="tag">.NET / Core</span>
+              <span class="tag">.NET Core → .NET 10</span>
+              <span class="tag">.NET Framework</span>
               <span class="tag">TypeScript</span>
               <span class="tag">JavaScript</span>
               <span class="tag">ReactJS</span>
+              <span class="tag">Aurelia JS</span>
+              <span class="tag">ASP.NET Web API</span>
             </div>
           </div>
           <div>
-            <div class="skill-cat-label">Backend &amp; Architecture</div>
+            <div class="skill-cat-label">Architecture &amp; Backend</div>
             <div class="tags">
               <span class="tag">Microservices</span>
               <span class="tag">Event-Driven</span>
               <span class="tag">REST APIs</span>
+              <span class="tag">gRPC</span>
               <span class="tag">CQRS</span>
-              <span class="tag">Distributed Systems</span>
+              <span class="tag">Clean Architecture</span>
+              <span class="tag">RabbitMQ</span>
+              <span class="tag">Azure Service Bus</span>
+            </div>
+          </div>
+          <div>
+            <div class="skill-cat-label">Databases</div>
+            <div class="tags">
+              <span class="tag">MySQL</span>
+              <span class="tag">SQL Server</span>
+              <span class="tag">Azure SQL</span>
+              <span class="tag">PostgreSQL</span>
+              <span class="tag">MongoDB</span>
+              <span class="tag">Redis</span>
+              <span class="tag">Entity Framework Core</span>
+              <span class="tag">Data modelling</span>
             </div>
           </div>
           <div>
@@ -915,21 +949,34 @@
               <span class="tag">Azure</span>
               <span class="tag">AWS</span>
               <span class="tag">Docker</span>
+              <span class="tag">Kubernetes</span>
               <span class="tag">GitHub Actions</span>
-              <span class="tag">ArgoCD</span>
               <span class="tag">Azure DevOps</span>
+              <span class="tag">ArgoCD</span>
+              <span class="tag">TeamCity</span>
+              <span class="tag">Octopus Deploy</span>
             </div>
           </div>
           <div>
-            <div class="skill-cat-label">Data · Messaging · Quality</div>
+            <div class="skill-cat-label">Testing &amp; Quality</div>
             <div class="tags">
-              <span class="tag">SQL Server</span>
-              <span class="tag">MongoDB</span>
-              <span class="tag">MySQL</span>
-              <span class="tag">Redis</span>
-              <span class="tag">RabbitMQ</span>
               <span class="tag">xUnit</span>
+              <span class="tag">SpecFlow (BDD)</span>
               <span class="tag">SonarQube</span>
+              <span class="tag">Unit testing</span>
+              <span class="tag">Integration testing</span>
+            </div>
+          </div>
+          <div>
+            <div class="skill-cat-label">Tools &amp; Practices</div>
+            <div class="tags">
+              <span class="tag">Git</span>
+              <span class="tag">Agile / Scrum</span>
+              <span class="tag">JIRA</span>
+              <span class="tag">Swagger / OpenAPI</span>
+              <span class="tag">Code review</span>
+              <span class="tag">GitHub Copilot</span>
+              <span class="tag">Claude Code</span>
             </div>
           </div>
         </div>
@@ -950,11 +997,11 @@
           </div>
           <div class="tl-body">
             <div class="tl-header">
-              <div class="tl-title">Software Engineer · <span class="company">Airline Software Company</span></div>
-              <div class="tl-period">May 2024 — Jun 2026 · Toronto</div>
+              <div class="tl-title">Software Engineer · <span class="company">Solution-Tek Inc</span></div>
+              <div class="tl-period">May 2024 — Jul 2026 · Toronto, ON</div>
             </div>
-            <p class="tl-impact">Built airline disruption-management platforms and a compensation engine processing <strong>$2M+ in vouchers for 200k+ passengers</strong>. Led MongoDB → MySQL migration, mentored engineers.</p>
-            <div class="tl-stack">.NET Core · RabbitMQ · MySQL · React · TypeScript · xUnit</div>
+            <p class="tl-impact">Built airline disruption-management and passenger-experience microservice platforms for major global carriers, including a compensation engine that issued <strong>$2M+ in vouchers to 200k+ passengers</strong>. Led the MongoDB → MySQL migration, built internal React/TypeScript tooling, mentored engineers and set code review standards.</p>
+            <div class="tl-stack">.NET Core · RabbitMQ · MySQL · MongoDB · React · TypeScript · Docker · xUnit</div>
           </div>
         </div>
 
@@ -966,10 +1013,10 @@
           <div class="tl-body">
             <div class="tl-header">
               <div class="tl-title">Senior Engineer · <span class="company">Axxess Technologies</span></div>
-              <div class="tl-period">Apr 2020 — Mar 2024 · Dallas, TX</div>
+              <div class="tl-period">Apr 2020 — Mar 2024 · Dallas, TX (Remote)</div>
             </div>
-            <p class="tl-impact">Led architecture across healthcare product suites; migrated <strong>10+ live agencies to SaaS with zero data loss</strong>. Improved CI/CD pipelines and onboarded new engineers.</p>
-            <div class="tl-stack">C# · SQL Server · Redis · CQRS · TeamCity · Octopus · Kibana</div>
+            <p class="tl-impact">Owned architecture and integration decisions for care-at-home SaaS backends serving <strong>thousands of healthcare providers</strong>, with HL7 and FHIR integrations for CCDA generation. Modelled the MySQL schemas, automated Azure DevOps CI/CD, and wrote the team's onboarding material and coding standards.</p>
+            <div class="tl-stack">C# · MySQL · Redis · EF Core · CQRS · Docker · Aurelia JS · HL7 · FHIR</div>
           </div>
         </div>
 
@@ -980,11 +1027,11 @@
           </div>
           <div class="tl-body">
             <div class="tl-header">
-              <div class="tl-title">Software Developer · <span class="company">Sidmach Technologies</span></div>
-              <div class="tl-period">Oct 2017 — Mar 2020 · Lagos</div>
+              <div class="tl-title">Software Consultant · <span class="company">SovTech</span></div>
+              <div class="tl-period">May 2021 — Dec 2022 · Remote, South Africa</div>
             </div>
-            <p class="tl-impact">Built enterprise applications and integration APIs for education &amp; public-sector clients across requirements, development, testing, and deployment.</p>
-            <div class="tl-stack">C# · VB.NET · SQL · JavaScript · Azure DevOps · Serverless</div>
+            <p class="tl-impact">Built a .NET Core and CommerceTools microservice for a UK fast-food chain's e-commerce replatform, moving <strong>500k+ customer records</strong> from on-premise systems to the cloud with no data loss.</p>
+            <div class="tl-stack">.NET Core · CommerceTools · Microservices · REST APIs · Azure</div>
           </div>
         </div>
 
@@ -994,11 +1041,11 @@
           </div>
           <div class="tl-body">
             <div class="tl-header">
-              <div class="tl-title">Consulting · <span class="company">SovTech · Brightstar Technologies</span></div>
-              <div class="tl-period">2021 — 2022 · Remote</div>
+              <div class="tl-title">Software Developer · <span class="company">Sidmach Technologies</span></div>
+              <div class="tl-period">Oct 2017 — Mar 2020 · Lagos, Nigeria</div>
             </div>
-            <p class="tl-impact">Cloud-native customer microservices for a UK fast-food chain's ecommerce migration — <strong>500k+ customer records</strong> moved to cloud. Also architected accounting SaaS for SMEs.</p>
-            <div class="tl-stack">.NET Core · CommerceTools · Microservices</div>
+            <p class="tl-impact">Built enterprise web and desktop applications, REST and WCF/SOAP services, and <strong>Paystack, Flutterwave and Unified Payments</strong> integrations for education and public-sector clients, across the full SDLC. Began as a Microsoft 4Afrika intern (2017).</p>
+            <div class="tl-stack">C# · VB.NET · ASP.NET MVC · WCF · SQL Server · Azure Functions</div>
           </div>
         </div>
 
@@ -1082,15 +1129,15 @@
               <rect x="312" y="22" width="28" height="138" rx="3" fill="#5BC4AE" fill-opacity="0.68" stroke="#5BC4AE" stroke-width="2"/>
               <rect x="348" y="16" width="28" height="144" rx="3" fill="#5BC4AE" fill-opacity="0.75" stroke="#5BC4AE" stroke-width="2"/>
               <!-- label -->
-              <text x="200" y="12" text-anchor="middle" font-family="JetBrains Mono,monospace" font-size="10" fill="#5BC4AE" fill-opacity="0.9">10 agencies · zero data loss</text>
+              <text x="200" y="12" text-anchor="middle" font-family="JetBrains Mono,monospace" font-size="10" fill="#5BC4AE" fill-opacity="0.9">thousands of providers</text>
             </svg>
-            <span class="img-note" style="position:relative;z-index:1;">migration flow</span>
+            <span class="img-note" style="position:relative;z-index:1;">service flow</span>
             <span class="label-badge dark" style="position:relative;z-index:1;">HEALTHCARE</span>
           </div>
           <div class="work-card-body">
-            <div class="work-card-title">SaaS Platform Migration</div>
-            <p class="work-card-desc">Moved live agencies onto a modern SaaS platform powering compliance, scheduling &amp; clinical docs — <strong>10+ agencies, zero data loss.</strong></p>
-            <div class="work-card-stack">C# · SQL Server · CQRS · Redis</div>
+            <div class="work-card-title">Healthcare Backend Services</div>
+            <p class="work-card-desc">Compliance, scheduling &amp; clinical documentation services for care-at-home SaaS, with HL7/FHIR CCDA generation — <strong>used by thousands of providers.</strong></p>
+            <div class="work-card-stack">C# · MySQL · CQRS · HL7 · FHIR</div>
           </div>
         </div>
 
@@ -1148,6 +1195,20 @@
         </div>
 
       </div>
+
+      <div class="projects-panel fade-in">
+        <div class="section-kicker" style="margin-bottom:0;">Personal projects · built solo with Claude Code agents</div>
+        <div class="projects-list">
+          <div>
+            <div class="project-title"><a href="https://dashline.ca" target="_blank" rel="noopener">Dashline ↗</a></div>
+            <p class="project-desc">Browser-based 3D transit driving game built with three.js.</p>
+          </div>
+          <div>
+            <div class="project-title">Transit trip planner<span class="project-status">In development</span></div>
+            <p class="project-desc">.NET Core API consuming GTFS-Realtime feeds that answers trip questions in plain language through an LLM API, with a React Native front end.</p>
+          </div>
+        </div>
+      </div>
     </section>
 
     <!-- CERTS + CONTACT -->
@@ -1179,8 +1240,8 @@
             <span class="cert-year">2017</span>
           </div>
           <div class="cert-row">
-            <span class="cert-name">Certified Secure Computer User · EC-Council</span>
-            <span class="cert-year">2018</span>
+            <span class="cert-name">MCP: Azure Infrastructure Solutions · Microsoft</span>
+            <span class="cert-year">2017</span>
           </div>
         </div>
       </div>
@@ -1192,10 +1253,10 @@
         <div class="contact-left">
           <div class="contact-kicker">Let's build something reliable</div>
           <div class="contact-heading">Get in touch</div>
-          <div class="contact-sub">afeezirekeola@gmail.com · Oakville, ON</div>
+          <div class="contact-sub">adefeez@gmail.com · Oakville, ON</div>
         </div>
         <div class="contact-right">
-          <a href="mailto:afeezirekeola@gmail.com" class="contact-btn-primary">Email me ↗</a>
+          <a href="mailto:adefeez@gmail.com" class="contact-btn-primary">Email me ↗</a>
           <div class="contact-links-row">
             <a href="https://www.linkedin.com/in/afeez-irekeola" target="_blank" rel="noopener" class="contact-link">in/afeez-irekeola</a>
             <a href="https://github.com/hayfeez-dev" target="_blank" rel="noopener" class="contact-link">github/hayfeez-dev</a>
